@@ -1,0 +1,901 @@
+P,judge_output
+5.0,"DIFFICULTY: Understanding the steps or procedures
+MOVE: Asks for the next concrete step: finding the total after the husband’s spoons
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Understanding required steps
+MOVE: Prompts the next step—include Carmen’s bids in the total
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Understanding the steps or procedures
+MOVE: Prompts the student to add the opening bid to the accumulated increase
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Gives the equation setup
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Prompts the student to reconsider how the number of guests relates to the hotdogs made
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks how many are left, without clarifying what to find
+SCORES: {""P"": 2}"
+1.0,"DIFFICULTY: Identifying relevant information
+MOVE: Gives the answer without identifying relevant information
+SCORES: {""P"": 1}"
+2.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Explains how to use the one-third relationship
+SCORES: {""P"": 2}"
+3.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Confirms the correct answer with praise
+SCORES: {""P"": 3}"
+5.0,"DIFFICULTY: Choosing operations and ordering numbers
+MOVE: Prompts adding the daily and weekend sales
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Reminds her each case holds 8 pencils and asks for the number of cases
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks for Thursday’s revenue to support the comparison
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Asks for the weekend water total
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Understanding required steps
+MOVE: Guides the next step: divide the area by the length
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Choosing the correct numbers and operation
+MOVE: Corrects the division setup to 360 ÷ 9 and asks the student to calculate
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Identifying relevant information
+MOVE: Points to dividing 360 by the converted length, 9
+SCORES: {""P"": 5}"
+1.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Gives praise only
+SCORES: {""P"": 1}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: States how supply cost relates to sales revenue in finding profit
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Underlying ideas and when to apply them
+MOVE: Asks the student to identify the supply cost
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Understanding required steps
+MOVE: Corrects target total and prompts finding points still needed
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Understanding the required steps
+MOVE: Prompts him to identify the amounts already given
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Corrects the width calculation without clarifying what perimeter is being asked for
+SCORES: {""P"": 2}"
+1.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Gives the answer without teaching a strategy
+SCORES: {""P"": 1}"
+4.0,"DIFFICULTY: Knowing which steps to use
+MOVE: Prompts the next calculation step
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Identifies the total to divide by five to find the monthly payment
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Identifying relevant information
+MOVE: Asks for the violence count using the student’s shoplifter count
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: identifying relevant information
+MOVE: asks for daily pages using 39 pages, without accounting for the 15 already read
+SCORES: {""P"": 2}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Prompts her to reason about total books sold from the amounts sold and left over
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Prompts the student to find total steps taken before calculating the jog steps
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Points out the food cost was counted twice and asks for the total
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Checks how many books remain unsold
+SCORES: {""P"": 2}"
+4.0,"DIFFICULTY: Required steps or procedures
+MOVE: Asks for the original total as the next step
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Recognizing the problem type and choosing a strategy
+MOVE: Prompts her to choose a calculation for the full download after the restart
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Clarifies the quantities in the story and asks for the total she had
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Restates how the starting notes and package form the total
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding the steps or procedures
+MOVE: Restates the correct equation to set up
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Understanding what the problem asks
+MOVE: Corrects the weekend multiplication
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Asks how many people there were
+SCORES: {""P"": 2}"
+1.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Praises the student without guidance
+SCORES: {""P"": 1}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Probes whether the customer earns more rewards on this trip
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Prompts the student to calculate the final payment
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Understanding discount concepts and when to apply them
+MOVE: Asks the student to apply both discounts to the $43 purchase price
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Asks how to scale each sandwich’s ingredient amounts for 5 sandwiches
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Understanding the required steps
+MOVE: Gives the steps: calculate interest, add it to the principal, then divide by five
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Prompts calculating the total hotdogs needed for 40 guests wanting two each
+SCORES: {""P"": 4}"
+1.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Gives the answer without explaining the idea
+SCORES: {""P"": 1}"
+3.0,"DIFFICULTY: Identifying relevant information
+MOVE: Asks for the total windows in each house
+SCORES: {""P"": 3}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks for the total across two houses
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: Recognizing the problem type and choosing a strategy
+MOVE: Asks the student to count Carmen’s bids
+SCORES: {""P"": 2}"
+3.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Confirms the correct answer
+SCORES: {""P"": 3}"
+2.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Checks the money earned from selling 100 cards
+SCORES: {""P"": 2}"
+4.0,"DIFFICULTY: Number order or operation
+MOVE: Prompts her to relate cards sold to cards kept
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Identifying relevant information
+MOVE: Focuses on the kept fraction and asks how many cards it represents
+SCORES: {""P"": 4}"
+1.0,"DIFFICULTY: Identifying relevant information
+MOVE: Gives praise without helping distinguish relevant from irrelevant information
+SCORES: {""P"": 1}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks about the amount of taffy bought
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Understanding required steps
+MOVE: Prompts her to calculate the cost of the second pound
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Prompts adding the purchase amounts
+SCORES: {""P"": 2}"
+4.0,"DIFFICULTY: Number order and operation choice
+MOVE: Asks the student to work out the amount before the orange house from the quantities given
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Prompts the student to count the bids
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Identifying relevant information
+MOVE: Uses the 2,000 remaining steps to prompt finding steps already taken
+SCORES: {""P"": 4}"
+3.0,"DIFFICULTY: Choosing the correct operation or number order
+MOVE: Asks for the width
+SCORES: {""P"": 3}"
+1.0,"DIFFICULTY: Identifying relevant information
+MOVE: Praise only
+SCORES: {""P"": 1}"
+5.0,"DIFFICULTY: Understanding when to apply underlying ideas
+MOVE: Prompts her to apply the same per-dozen calculation to cupcakes
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Gives the correct costs to add for the total
+SCORES: {""P"": 4}"
+1.0,"DIFFICULTY: Choosing the correct number order or operation
+MOVE: Confirms the correct total
+SCORES: {""P"": 1}"
+1.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Gives the number of boxes
+SCORES: {""P"": 1}"
+4.0,"DIFFICULTY: Choosing the correct operation
+MOVE: Asks for the weekend water count
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding the required steps
+MOVE: Says the first two calculations are correct and flags an extra step
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding required steps or procedures
+MOVE: Prompts the next step by asking how many people to include
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding required steps
+MOVE: Prompts the student to consider what happens after 20 years
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Understanding required steps
+MOVE: Directs the student to calculate 50% of the pension for the remaining 10 years
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Prompts her to find what remains after 6,000 of the 8,000 total steps
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Choosing the correct operation
+MOVE: Asks how many tickets were bought
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks how much of the file remains to download
+SCORES: {""P"": 2}"
+3.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Asks how much was spent on candy
+SCORES: {""P"": 3}"
+3.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Asks for the first-year sales number
+SCORES: {""P"": 3}"
+4.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Prompts the student to calculate savings for two tubs separately
+SCORES: {""P"": 4}"
+3.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Restates the relationship and asks for the number of old records
+SCORES: {""P"": 3}"
+4.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Gives an analogous example and asks the student to apply the same concept
+SCORES: {""P"": 4}"
+1.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Confirms the answer
+SCORES: {""P"": 1}"
+1.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Confirms the answer without teaching a strategy
+SCORES: {""P"": 1}"
+4.0,"DIFFICULTY: Recognizing problem type and choosing a strategy
+MOVE: Prompts subtraction to find the remaining amount
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Prompts the student to connect one-third to the whole
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Identifying relevant information
+MOVE: Uses the relevant fraction and remaining amount to find the total
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Prompts the student to reason from the spoons left and used to find how many she started with
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Asks him to connect the fraction sold and sale revenue to the starting number of cards
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Prompts the student to find the amount before sampling
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding required steps or procedures
+MOVE: Prompts the student to calculate 25 × 12
+SCORES: {""P"": 4}"
+3.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Confirms the corrected calculation
+SCORES: {""P"": 3}"
+3.0,"DIFFICULTY: Number order or operation choice
+MOVE: Praises the correct conversion
+SCORES: {""P"": 3}"
+1.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Praises the answer without teaching
+SCORES: {""P"": 1}"
+4.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Gives the add-principal-and-interest strategy and asks for a retry
+SCORES: {""P"": 4}"
+3.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks for the number of hotdogs needed for 40 guests
+SCORES: {""P"": 3}"
+1.0,"DIFFICULTY: Understanding required steps or procedures
+MOVE: Praise only
+SCORES: {""P"": 1}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks for the first-year sales count
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: Recognizing the problem type and choosing a strategy
+MOVE: Shows subtraction to find second-year books, then asks for the price calculation
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: understanding what the problem is asking
+MOVE: corrects the subtraction and asks for the earnings
+SCORES: {""P"": 2}"
+1.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Says 65 books is the answer
+SCORES: {""P"": 1}"
+5.0,"DIFFICULTY: Identifying relevant information
+MOVE: Points to adding the 800 green turtles to the hawksbill total
+SCORES: {""P"": 5}"
+1.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Praise only
+SCORES: {""P"": 1}"
+2.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Points out the girls’ and son’s pancakes are already included
+SCORES: {""P"": 2}"
+1.0,"DIFFICULTY: Identifying relevant information
+MOVE: Praises the student
+SCORES: {""P"": 1}"
+2.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Gives the cost calculation to use
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Corrects the subtraction to find the remaining time
+SCORES: {""P"": 2}"
+3.0,"DIFFICULTY: Identifying relevant information
+MOVE: Asks for the total cost of both rings
+SCORES: {""P"": 3}"
+4.0,"DIFFICULTY: Steps or procedures
+MOVE: Identifies the next step and asks for the next week's amount
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Understanding the steps or procedures
+MOVE: Prompts the student to continue to the following week
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Choosing the correct operation or number order
+MOVE: Restates what to find after missing a workday
+SCORES: {""P"": 2}"
+4.0,"DIFFICULTY: Number order or operation choice
+MOVE: Prompts him to calculate the pay for the missed day
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Choosing the correct operation or number order
+MOVE: Prompts him to find the friends’ total
+SCORES: {""P"": 4}"
+3.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Asks for the second group’s pet total
+SCORES: {""P"": 3}"
+1.0,"DIFFICULTY: Recognizing problem type and choosing a strategy
+MOVE: Praises the completed answer
+SCORES: {""P"": 1}"
+2.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Asks for the number of weeks in 70 days
+SCORES: {""P"": 2}"
+1.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Gives the final subtraction and answer
+SCORES: {""P"": 1}"
+2.0,"DIFFICULTY: Identifying relevant information
+MOVE: Asks the student to add $50 to the balance
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Identifies 16 and 25 as the amounts to add
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Corrects the multiplication result
+SCORES: {""P"": 2}"
+3.0,"DIFFICULTY: Identifying relevant information
+MOVE: Confirms the correct answer
+SCORES: {""P"": 3}"
+4.0,"DIFFICULTY: Identifying relevant information
+MOVE: Asks the student to explain the final subtraction
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Corrects the subtraction and identifies the result as the vertical-stripe count
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Asks student to find an error in the last calculation
+SCORES: {""P"": 2}"
+4.0,"DIFFICULTY: Understanding the underlying idea of what to count
+MOVE: Prompts her to combine the bunnies remaining with the kittens
+SCORES: {""P"": 4}"
+1.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Gives the correct total
+SCORES: {""P"": 1}"
+3.0,"DIFFICULTY: Identifying relevant information
+MOVE: Praises the correct answer
+SCORES: {""P"": 3}"
+4.0,"DIFFICULTY: Steps or procedures
+MOVE: States how the extra tank’s cost compares
+SCORES: {""P"": 4}"
+1.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Praise only
+SCORES: {""P"": 1}"
+5.0,"DIFFICULTY: Choosing the correct operation
+MOVE: Tells the student to divide by 4/5
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Identifying relevant information
+MOVE: Focuses on the remaining distance and asks the student to recalculate the speed
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Identifying relevant information
+MOVE: Asks for speed using the remaining distance and the stated total time
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Explains that hot dogs are half the burger count and asks for their number
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Prompts the student to find the purple-egg case
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Choosing the correct operation
+MOVE: Prompts the student to multiply the probabilities
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Asks about the cents-to-dollars conversion
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Choosing the correct operation
+MOVE: Explains to add the 2 lost chalk pieces back
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Understanding required steps
+MOVE: Asks for the next step: find houses visited in 4 hours
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Understanding required steps
+MOVE: Shows the steps in sequence
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Prompts the student to apply the total-time limit to the fifth maze
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Understanding required steps
+MOVE: Prompts her to calculate the amount spent
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Prompts her to identify Kathleen’s remaining money
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Prompts the student to find the total
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding required steps
+MOVE: Calculates the number of medium posters
+SCORES: {""P"": 4}"
+1.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Praises the completed solution
+SCORES: {""P"": 1}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Corrects the per-grade subtraction and division steps
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Identifying relevant information
+MOVE: Corrects the multiplication result
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Corrects Jack’s number of trophies
+SCORES: {""P"": 2}"
+1.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Confirms the answer without explaining the operations
+SCORES: {""P"": 1}"
+5.0,"DIFFICULTY: Understanding the steps or procedures
+MOVE: Shows how to find the width, then the perimeter
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Identifying relevant information
+MOVE: Distinguishes the total steps from the steps remaining after the jog
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Corrects the division calculation
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Understanding required steps
+MOVE: Uses the equal split to prompt the next calculation
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Understanding required steps
+MOVE: Explains that the combined 160 is being counted twice
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Understanding required steps
+MOVE: Prompts dividing the combined time between the two videos
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Identifying relevant information
+MOVE: Highlights that 120 seconds is shared by two videos and prompts dividing by two
+SCORES: {""P"": 5}"
+3.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks her to recalculate Halima’s age
+SCORES: {""P"": 3}"
+4.0,"DIFFICULTY: Underlying ideas and when to apply them
+MOVE: Prompts her to account for the stairs going down as well
+SCORES: {""P"": 4}"
+1.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Gives the answer without explaining the calculation
+SCORES: {""P"": 1}"
+3.0,"DIFFICULTY: underlying ideas and when to apply them
+MOVE: asks for the total budget
+SCORES: {""P"": 3}"
+1.0,"DIFFICULTY: Understanding required steps
+MOVE: Praise only
+SCORES: {""P"": 1}"
+5.0,"DIFFICULTY: Identifying relevant information
+MOVE: Uses both pen counts to find their difference
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Challenges the implausible time difference
+SCORES: {""P"": 4}"
+1.0,"DIFFICULTY: Steps or procedures
+MOVE: Gives the total only
+SCORES: {""P"": 1}"
+5.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Directs her to add the windows, then multiply by 4 panes per window
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Choosing the correct numbers or operation
+MOVE: Identifies a fraction to use and prompts a calculation
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Understanding the steps or procedures
+MOVE: Gives the episode total and prompts the next step to find the viewing time
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks for meals per person per day
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Prompts a calculation of miles per week
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: Identifying relevant information
+MOVE: Corrects the division calculation
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: Identifying relevant information
+MOVE: Prompts the student to calculate 52 − 6
+SCORES: {""P"": 2}"
+3.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Praises the correct answer
+SCORES: {""P"": 3}"
+5.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Frames the total as the sum of the bill and gratuity, and directs the student to add
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks the student to count the red cards
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Identifying relevant information
+MOVE: Prompts him to combine the attendance figures
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks how many additional bags are needed beyond the 30 already made
+SCORES: {""P"": 4}"
+1.0,"DIFFICULTY: Understanding which steps or procedures are needed
+MOVE: Gives the answer without showing the steps
+SCORES: {""P"": 1}"
+1.0,"DIFFICULTY: understanding the steps or procedures
+MOVE: Gives the answer without explaining the steps
+SCORES: {""P"": 1}"
+2.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Calculates 90 × 2 without explaining why
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Asks how to scale from 1 part to 10 parts
+SCORES: {""P"": 5}"
+1.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Gives the corrected subtraction result
+SCORES: {""P"": 1}"
+3.0,"DIFFICULTY: Understanding required steps or procedures
+MOVE: Asks the student to find an error in the first calculation
+SCORES: {""P"": 3}"
+3.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Asks the student to identify where they went wrong
+SCORES: {""P"": 3}"
+1.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Praise only
+SCORES: {""P"": 1}"
+4.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Asks how many toys are full price
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Prompts the student to identify the total bags already made
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding required steps or procedures
+MOVE: Corrects the multiplication and prompts for the total
+SCORES: {""P"": 4}"
+1.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Praises the correct answer
+SCORES: {""P"": 1}"
+4.0,"DIFFICULTY: Identifying relevant information
+MOVE: Prompts the student to find the combined pencil total
+SCORES: {""P"": 4}"
+3.0,"DIFFICULTY: Understanding required steps
+MOVE: Asks the student to reflect on the earlier mistake
+SCORES: {""P"": 3}"
+4.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Frames profit as comparing the new value with the initial purchase price
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks how she calculated the amount left after buying the t-shirt
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Identifying the steps needed
+MOVE: Prompts the student to subtract the deposit from the remaining cash
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Prompts the student to work out profit using the known half-dozen cost
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Directs the student to add 3 to the 1 bag left
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Identifying relevant information
+MOVE: Uses the first-station arrival and work arrival times to find the remaining travel time
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Prompts the student to find the requested phone bill
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Prompts calculation of the other buying option
+SCORES: {""P"": 2}"
+4.0,"DIFFICULTY: Identifying relevant information
+MOVE: Prompts her to determine the total homework hours
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Steps or procedures
+MOVE: Subtract the practice nights from the available days
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: understanding required steps
+MOVE: asks the student to identify the mistaken step
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Reminds him to include the cats in the total
+SCORES: {""P"": 4}"
+3.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Praise after the student correctly explains the solution
+SCORES: {""P"": 3}"
+5.0,"DIFFICULTY: Understanding required steps or procedures
+MOVE: Prompts the student to fill in the cost details and calculate the total for two people
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Probes the meaning of “2/5 times less”
+SCORES: {""P"": 2}"
+3.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks how many books Kristin must read
+SCORES: {""P"": 3}"
+5.0,"DIFFICULTY: Understanding when to apply earning and spending concepts
+MOVE: Prompts her to account for the $20 dye expense when finding the remaining money
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks how many ducks Ephraim bought
+SCORES: {""P"": 2}"
+1.0,"DIFFICULTY: Understanding the steps or procedures
+MOVE: Praises the student without giving a next step
+SCORES: {""P"": 1}"
+5.0,"DIFFICULTY: Identifying relevant information
+MOVE: Uses the relevant numbers—10 girls total and 8 who joined—to find how many didn’t join
+SCORES: {""P"": 5}"
+1.0,"DIFFICULTY: Understanding what the problem asks
+MOVE: Confirms the answer
+SCORES: {""P"": 1}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Prompts the student to find what remains after spending 60%
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Prompts the student to add the values of the cards Jane gives Matt
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Understanding the required steps
+MOVE: Asks for the next calculation using the remaining stamping time
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Identifying relevant information
+MOVE: Uses the 90-second goal and 30 seconds on day three to find the remaining increase
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Recognizing the problem type and choosing a strategy
+MOVE: Says the student missed the 30-second day
+SCORES: {""P"": 2}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Explains combining elapsed days with additional days
+SCORES: {""P"": 4}"
+1.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Confirms the student's reasoning without clarifying the question
+SCORES: {""P"": 1}"
+3.0,"DIFFICULTY: understanding the required steps
+MOVE: Praises the student’s corrected solution
+SCORES: {""P"": 3}"
+4.0,"DIFFICULTY: Understanding required steps
+MOVE: Questions the final calculation step
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Prompts using division to share boys equally among classes
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding required steps or procedures
+MOVE: Questions how the “3 more” relationship was used
+SCORES: {""P"": 4}"
+3.0,"DIFFICULTY: Identifying relevant information
+MOVE: Confirms the correct solution with praise
+SCORES: {""P"": 3}"
+2.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Asks for multiplication using weekday hours as the weekly total
+SCORES: {""P"": 2}"
+4.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Prompts adding everyone included in the total
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Identifies the three groups to add and asks for their total
+SCORES: {""P"": 5}"
+3.0,"DIFFICULTY: Number order or operation choice
+MOVE: Corrects the total and asks the student to find the arithmetic error
+SCORES: {""P"": 3}"
+2.0,"DIFFICULTY: Identifying relevant information
+MOVE: Asks about subtracting fractions
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Understanding required steps
+MOVE: Asks for the next step: finding the total price of both pairs
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Choosing the correct numbers/order and operation
+MOVE: Asks for the discounted price of the second pair
+SCORES: {""P"": 2}"
+4.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Gives a sequence of steps and asks for the final fish count
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Number order or operation choice
+MOVE: Directs Ayisha to add all three monthly counts
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks for the egg carton’s price
+SCORES: {""P"": 2}"
+4.0,"DIFFICULTY: Choosing the correct operation
+MOVE: Prompts him to find how many marbles Reggie lost
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Questions how the weekly amount became $1,820
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks for the amount remaining after the first spray
+SCORES: {""P"": 2}"
+1.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Gives the correct final calculation and answer
+SCORES: {""P"": 1}"
+4.0,"DIFFICULTY: Identifying relevant information
+MOVE: Adds a fourth quantity and asks the student to find the error
+SCORES: {""P"": 4}"
+3.0,"DIFFICULTY: Understanding required steps or procedures
+MOVE: Praises the correct answer
+SCORES: {""P"": 3}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks for the weekly cost of the bread items
+SCORES: {""P"": 2}"
+4.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Prompts the student to find the duration from the total amount
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Corrects daily-use calculation and asks how long 105 grams lasts at 21 grams per day
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Identifying relevant information
+MOVE: Uses the equal tank size to guide combining the two refill costs
+SCORES: {""P"": 4}"
+3.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Prompts the student to add the airplane-trip times
+SCORES: {""P"": 3}"
+1.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Praises the student
+SCORES: {""P"": 1}"
+4.0,"DIFFICULTY: Choosing the correct numbers and operations
+MOVE: Lists costs to add for the months
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Asks for the total weight of all the eggs
+SCORES: {""P"": 2}"
+4.0,"DIFFICULTY: Identifying relevant information
+MOVE: Asks for the stated pants-and-shirt cost
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Completes the algebraic steps to find the coat’s price
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Supplies the equation to use
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Prompts the next calculation using half the remainder
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Checks the number of days in 3 weeks
+SCORES: {""P"": 2}"
+2.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Prompts him to add the two waiting periods
+SCORES: {""P"": 2}"
+3.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Corrects the specialists’ charge and asks for the total bill
+SCORES: {""P"": 3}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks how much water remains after pool and household use
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Uses the equal-cost relationship to set Rick’s cost and prompts Adam’s cost
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Choosing the correct operation
+MOVE: Prompts adding Rick’s and Jose’s costs
+SCORES: {""P"": 4}"
+1.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Confirms the answer
+SCORES: {""P"": 1}"
+2.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Asks about the purple-egg portion without clarifying how to combine the probabilities
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Identifying relevant information
+MOVE: Highlights the total number of people and meatballs per person, then asks for Antonio’s share
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Asks for the result of the first subtraction
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Reframes the task as finding how many have non-green eyes
+SCORES: {""P"": 5}"
+1.0,"DIFFICULTY: Understanding the steps or procedures
+MOVE: Confirms the answer without explaining a step
+SCORES: {""P"": 1}"
+5.0,"DIFFICULTY: Choosing the correct operation and number order
+MOVE: Prompts her to find John’s age as half of Tonya’s
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Identifying relevant information
+MOVE: Corrects the operation for finding John’s age
+SCORES: {""P"": 2}"
+1.0,"DIFFICULTY: choosing the correct operation or number order
+MOVE: confirms the final total without teaching the operation or number order
+SCORES: {""P"": 1}"
+4.0,"DIFFICULTY: Choosing the correct operation or number order
+MOVE: Asks her to find half of the 40 feet
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Distinguishes trees remaining after cutting from the total to find
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Identifying relevant information
+MOVE: Combines toothpaste per brushing with daily brushing frequency
+SCORES: {""P"": 5}"
+3.0,"DIFFICULTY: Recognizing problem type and strategy
+MOVE: Prompts the student to scale the time from half a mile to a full mile
+SCORES: {""P"": 3}"
+4.0,"DIFFICULTY: Knowing the steps or procedures
+MOVE: Prompts adding the wheels together
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Choosing the correct operation or number order
+MOVE: Asks what quantity the problem is asking for
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Understanding required steps
+MOVE: Asks how many people need 12 slices each
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Prompts finding the total slices needed
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Choosing the correct operation
+MOVE: Tells the student to add the starting amount
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Asks for the number of naps in 10 weeks
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Understanding required steps
+MOVE: Shows the calculation steps to find how many sprays are paid for, then the cost
+SCORES: {""P"": 5}"
+5.0,"DIFFICULTY: Choosing the correct operation
+MOVE: Asks how many of the 10 sprays Bob paid for
+SCORES: {""P"": 5}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Gives a calculation step
+SCORES: {""P"": 2}"
+3.0,"DIFFICULTY: choosing the correct operation and number order
+MOVE: confirms the answer without further guidance
+SCORES: {""P"": 3}"
+2.0,"DIFFICULTY: Number order or operation choice
+MOVE: Asks about gift money instead of the purchase calculation
+SCORES: {""P"": 2}"
+4.0,"DIFFICULTY: Identifying relevant information
+MOVE: Prompts him to find total fat added
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Corrects the comparison and refers to the dimensions
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Choosing the correct operation
+MOVE: Prompts adding the two ring costs
+SCORES: {""P"": 5}"
+1.0,"DIFFICULTY: Understanding required steps or procedures
+MOVE: Praises the student without guiding a step
+SCORES: {""P"": 1}"
+5.0,"DIFFICULTY: Understanding required steps
+MOVE: Prompts the student to find how many beads remain after totaling the non-silver beads
+SCORES: {""P"": 5}"
+3.0,"DIFFICULTY: understanding required steps or procedures
+MOVE: Gives the calculation result without explaining the next step
+SCORES: {""P"": 3}"
+5.0,"DIFFICULTY: Choosing the correct operation
+MOVE: Prompts the student to find two-thirds of 166
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Tells the student not to apply 2/3 and directs a subtraction
+SCORES: {""P"": 4}"
+2.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Prompts her to solve for x
+SCORES: {""P"": 2}"
+5.0,"DIFFICULTY: Choosing the correct operation
+MOVE: Prompts multiplying the number of cards by $10
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Understanding which steps or procedures are needed
+MOVE: Asks her to calculate the total value of the 5 cards
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Choosing the correct operation
+MOVE: Shows the correct calculation: 195 + 10
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Redirects her to use commission earnings as the amount for the 60%
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Choosing the correct number order or operation
+MOVE: Asks the student to identify the weight after the gain
+SCORES: {""P"": 4}"
+5.0,"DIFFICULTY: Number order or operation choice
+MOVE: Identifies 220 hours as the monthly amount and prompts division to find months
+SCORES: {""P"": 5}"
+1.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Only confirms the answer
+SCORES: {""P"": 1}"
+5.0,"DIFFICULTY: steps or procedures
+MOVE: Prompts the next calculation for violence
+SCORES: {""P"": 5}"
+4.0,"DIFFICULTY: Underlying ideas and when to apply them
+MOVE: Prompts him to combine the gumballs given away with those remaining
+SCORES: {""P"": 4}"
+1.0,"DIFFICULTY: Understanding what the problem is asking
+MOVE: Praises the answer
+SCORES: {""P"": 1}"
+2.0,"DIFFICULTY: Recognizing the problem type and strategy
+MOVE: Prompts conversion from seconds to minutes
+SCORES: {""P"": 2}"
+4.0,"DIFFICULTY: Understanding underlying ideas and when to apply them
+MOVE: Points out the seconds-to-minutes conversion is already done and asks for the answer
+SCORES: {""P"": 4}"
+4.0,"DIFFICULTY: Choosing the correct operation/order
+MOVE: Points out not to subtract the four dishes again
+SCORES: {""P"": 4}"

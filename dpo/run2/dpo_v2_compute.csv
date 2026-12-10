@@ -1,0 +1,4 @@
+step,gpu,minutes
+"DPO training, 241 pairs x 2 epochs",NVIDIA L4,7.6
+"DPO replies, 3004 test turns",NVIDIA L4,22.8
+Scoring,NVIDIA L4,2.9

@@ -1,0 +1,84 @@
+{
+  "config": {
+    "seed": 0,
+    "local_test": false,
+    "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+    "baseline_dir": "/content/drive/MyDrive/mathdial_project/qwen_baseline_lora",
+    "out_dir": "/content/drive/MyDrive/mathdial_project/dpo_pairs",
+    "max_history_turns": 12,
+    "include_profile": true,
+    "n_candidates": 6,
+    "temperature": 0.9,
+    "top_p": 1.0,
+    "max_new_tokens": 160,
+    "gen_batch_size": 8,
+    "judge_backend": "api",
+    "api_base_url": "https://ktaebuny--ep-deepseek-v4-1-flash-1017-server.us-west.modal.direct/v1",
+    "api_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "api_key_secret": "DPO_JUDGE_API_KEY",
+    "api_extra_body": {
+      "chat_template_kwargs": {
+        "thinking": true
+      }
+    },
+    "api_workers": 16,
+    "judge_model": "mistralai/Mistral-Small-24B-Instruct-2501",
+    "judge_4bit": "auto",
+    "judge_batch_size": 16,
+    "judge_max_new_tokens": 4000,
+    "c_max_new_tokens": 4000,
+    "rescore_temperature": 0.7,
+    "weights": {
+      "T": 0.5,
+      "G": 0.3,
+      "B": 0.2
+    },
+    "validate_judge": true,
+    "labels_dir": "/content/drive/MyDrive/mathdial_project/human_labels",
+    "pass_bar": 0.6,
+    "rules": {
+      "skip_solved_turns": true,
+      "skip_generic_target": false,
+      "max_turns_per_dialogue": 2,
+      "max_turns": 2000,
+      "chosen_min_T": 4,
+      "rejected_max_T": 2,
+      "min_T_gap": 2,
+      "max_length_ratio": 0.3,
+      "allow_easy_pairs": true,
+      "max_easy_frac": 0.2,
+      "max_T_disagreement": 1,
+      "chosen_min_G": 4,
+      "chosen_no_working": true
+    },
+    "pairs_tag": "_v2",
+    "dpo_eval_frac": 0.1,
+    "spot_check_n": 50,
+    "gpu_price_per_hour": null,
+    "score_turns": 1000
+  },
+  "stats": {
+    "pairs": 278,
+    "hard pairs": 237,
+    "easy pairs": 41,
+    "dialogues": 260,
+    "chosen mean T": 4.19,
+    "rejected mean T": 1.65,
+    "chosen mean S": 4.34,
+    "rejected mean S": 1.49,
+    "chosen mean words": 19.0,
+    "rejected mean words": 18.1,
+    "chosen asks a question": 0.817,
+    "rejected asks a question": 0.777,
+    "rejected leaks": 0.0
+  },
+  "turns_dropped": {
+    "student already solved": 3472,
+    "over per-dialogue cap": 5075,
+    "over total turn cap": 1642
+  },
+  "no_pair": {
+    "no eligible chosen": 482,
+    "no eligible rejected": 192
+  }
+}

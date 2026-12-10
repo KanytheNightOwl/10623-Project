@@ -1,0 +1,4 @@
+step,gpu,minutes
+"DPO training, 309 pairs x 2 epochs",NVIDIA A100-SXM4-40GB,7.3
+"DPO replies, 3004 test turns",NVIDIA A100-SXM4-40GB,23.8
+Scoring,NVIDIA A100-SXM4-40GB,1.5

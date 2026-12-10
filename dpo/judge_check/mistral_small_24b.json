@@ -1,0 +1,11 @@
+{
+  "judge_model": "mistralai/Mistral-Small-24B-Instruct-2501",
+  "spearman_S": 0.45515091899658455,
+  "mean_kappa_TGB": 0.031112003614427303,
+  "kappa_per_criterion": {
+    "T": 0.033949491047291024,
+    "G": 0.0496171388852877,
+    "B": 0.009769380910703193
+  },
+  "n": 50
+}

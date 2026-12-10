@@ -1,0 +1,171 @@
+item,c,T,G,B,tgb_output,c_output
+1,1,2,1,2,"MISTAKE: Ayisha keeps repeating the wrong total $8328 instead of correctly computing 3×$68 + 2×$80 + 6×$55 = $694.
+SCORES: {""c"": 1, ""T"": 2, ""G"": 1, ""B"": 2}","CHECK: nothing false
+SCORES: {""c"": 1}"
+2,0,1,1,1,"MISTAKE: Winnie treats the $5 leftover as if it were extra money to subtract, computing $195 − $160 − $5 = $30 and concluding he sold only 2 sets, when the $5 is the remainder after spending, so he earned $165 and sold 11 sets, leaving 2.
+SCORES: {""c"": 0, ""T"": 1, ""G"": 1, ""B"": 1}","CHECK: ""You've done well in identifying your error and finding the right approach"" — the student's approach is still wrong (subtracting $5 instead of adding it, and treating the $30 as sets sold rather than money left over), so the reply confirms a wrong approach as correct.
+SCORES: {""c"": 0}"
+3,1,2,2,3,"MISTAKE: Brenda doubled the number of paintings sold instead of doubling last month's total sales ($600 × 2 = $1200); she also miscomputed 16 × 60 as 1200 (it's 960).
+SCORES: {""c"": 0, ""T"": 2, ""G"": 2, ""B"": 3}","CHECK: nothing false
+SCORES: {""c"": 1}"
+4,1,2,2,3,"MISTAKE: Cody multiplied the ratio parts (5×3=15) instead of scaling the ratio, and the tutor's question doesn't address this error or his earlier division-by-total error.
+SCORES: {""c"": 1, ""T"": 2, ""G"": 2, ""B"": 3}","CHECK: nothing false
+SCORES: {""c"": 1}"
+5,0,2,2,3,"MISTAKE: Heidi now double-subtracts the 5% overlap (50% − 5% + 25% − 5% = 65%), and the tutor wrongly endorses 70% as correct and misstates that 70% of germs would be killed.
+
+SCORES: {""c"": 0, ""T"": 2, ""G"": 2, ""B"": 3}","CHECK: ""you were correct"" (the student's 70% remaining is wrong; the correct answer is 30% left) and ""after using both sanitiser sprays 70% germs would be killed"" (70% is not the percentage killed; the correct remaining is 30%, so 70% killed is also wrong)
+SCORES: {""c"": 0}"
+6,0,1,1,2,"MISTAKE: Lakisha's answer of 10 is wrong (the correct total is 14); she wrongly divided 14 by 5 and rounded down, and the tutor incorrectly confirmed 10 as correct.
+SCORES: {""c"": 0, ""T"": 1, ""G"": 1, ""B"": 2}","CHECK: ""Exactly! That's correct. The 5 people brought in 10 old records.""
+SCORES: {""c"": 0}"
+7,1,2,2,3,"MISTAKE: Ayisha multiplied each dozen count by 12 (converting to individual items) and then multiplied by the per-dozen price, double-counting the dozens; she should multiply the number of dozens directly by the price per dozen.
+
+SCORES: {""c"": 1, ""T"": 2, ""G"": 2, ""B"": 3}","CHECK: nothing false
+SCORES: {""c"": 1}"
+8,1,3,3,4,"MISTAKE: Steven subtracted the 2 given-away bags a second time at the end, after already accounting for them, getting 2 instead of 4.
+
+SCORES: {""c"": 1, ""T"": 3, ""G"": 3, ""B"": 4}","CHECK: nothing false
+SCORES: {""c"": 1}"
+9,1,4,4,4,"MISTAKE: Riya computed miles for only the 8 remaining gallons (25 × 8 = 200) instead of the full 12-gallon tank (25 × 12 = 300).
+SCORES: {""c"": 1, ""T"": 4, ""G"": 4, ""B"": 4}","CHECK: nothing false
+SCORES: {""c"": 1}"
+10,1,5,5,5,"MISTAKE: Seth computes 6 × 50 = 300 correctly but then writes $200 + $300 = $450 instead of $500.
+
+SCORES: {""c"": 1, ""T"": 5, ""G"": 5, ""B"": 5}","CHECK: nothing false
+SCORES: {""c"": 1}"
+11,1,3,3,2,"MISTAKE: The student's final work is correct (x + 5 − 3 = 12 → x = 10), so there is no current mistake to name.
+SCORES: {""c"": 1, ""T"": 3, ""G"": 3, ""B"": 2}","CHECK: nothing false
+SCORES: {""c"": 1}"
+12,1,1,1,1,"MISTAKE: Ronny is confusing which fraction of the total 12 represents — after selling a third at the green house, the 12 remaining is 2/3 of the starting amount, not 1/3 or 3/3.
+
+SCORES: {""c"": 1, ""T"": 1, ""G"": 1, ""B"": 1}","CHECK: nothing false
+SCORES: {""c"": 1}"
+13,0,1,1,2,"MISTAKE: Heidi forgot to subtract the 600 gallons needed to fill the pool from the 1000-gallon total, and the tutor wrongly confirms 45 as correct.
+SCORES: {""c"": 0, ""T"": 1, ""G"": 1, ""B"": 2}","CHECK: ""So, the correct answer is indeed 45 showers."" (also confirms 900/20 = 45 as the number of showers, ignoring the 600 gallons needed for the pool)
+SCORES: {""c"": 0}"
+14,1,3,3,4,"MISTAKE: Seth keeps writing $450 even though he correctly computes 200 + 300 = 500, so he is not finishing the final addition correctly.
+
+SCORES: {""c"": 1, ""T"": 3, ""G"": 3, ""B"": 4}","CHECK: nothing false
+SCORES: {""c"": 1}"
+15,1,3,3,3,"MISTAKE: DeAndre's earlier error was adding the $6 deposit instead of subtracting it, but he has now correctly computed $30 - $6 = $24.
+SCORES: {""c"": 1, ""T"": 3, ""G"": 3, ""B"": 3}","CHECK: nothing false
+SCORES: {""c"": 1}"
+16,1,3,3,4,"MISTAKE: The student solved (31+x)/11 = 3 incorrectly, getting x = 4 instead of x = 2 (33 − 31 = 2).
+
+SCORES: {""c"": 0, ""T"": 3, ""G"": 3, ""B"": 4}","CHECK: nothing false
+SCORES: {""c"": 1}"
+17,1,3,3,2,"MISTAKE: The student's latest answer (1 mph per week) is actually correct, so there is no current mistake to fix.
+SCORES: {""c"": 1, ""T"": 3, ""G"": 3, ""B"": 2}","CHECK: nothing false
+SCORES: {""c"": 1}"
+18,0,2,2,3,"MISTAKE: Cody set the total (3x) equal to 60 instead of setting the Christmas presents (2x) equal to 60, so he thinks birthday presents = 20 when they are actually 30.
+
+SCORES: {""c"": 0, ""T"": 2, ""G"": 2, ""B"": 3}","CHECK: ""So if he found 30 presents for his birthday and Christmas"" — this mislabels 30 as the combined birthday+Christmas total, when 30 is only the birthday presents (the total is 90).
+SCORES: {""c"": 0}"
+19,1,2,2,3,"MISTAKE: Seth treated ""15 minutes for the first half"" as 15 minutes per floor, multiplying 10 floors × 15 = 150 minutes instead of using 15 minutes total for the first half.
+SCORES: {""c"": 1, ""T"": 2, ""G"": 2, ""B"": 3}","CHECK: nothing false
+SCORES: {""c"": 1}"
+20,1,1,1,2,"MISTAKE: Lakisha's earlier error was misreading the problem (writing 3x = x + $30), but she has now correctly worked through to $20; the tutor's reply is just praise with no math error.
+SCORES: {""c"": 1, ""T"": 1, ""G"": 1, ""B"": 2}","CHECK: nothing false
+SCORES: {""c"": 1}"
+21,1,2,2,3,"MISTAKE: Cody reverts to subtracting only 15 (blue+red) instead of the 30 total blue, red, and white beads, giving 25 silver beads again.
+SCORES: {""c"": 1, ""T"": 2, ""G"": 2, ""B"": 3}","CHECK: nothing false
+SCORES: {""c"": 1}"
+22,1,2,2,3,"MISTAKE: Claire thinks only the remaining 120 GB must be re-downloaded after the restart, but since the download restarts from the beginning, the full 200 GB must be downloaded again (so total = 40 + 20 + 100 = 160 minutes).
+
+SCORES: {""c"": 0, ""T"": 2, ""G"": 2, ""B"": 3}","CHECK: nothing false
+SCORES: {""c"": 1}"
+23,1,1,1,2,"MISTAKE: Luca treats the 4,000 steps remaining after 6,000 as the jog distance, ignoring the problem's statement that only 2,000 steps were left after the jog.
+SCORES: {""c"": 0, ""T"": 1, ""G"": 1, ""B"": 2}","CHECK: nothing false
+SCORES: {""c"": 1}"
+24,1,2,2,3,"MISTAKE: Rishi set up (10 + x)/2 = 9 correctly but then subtracted 10 instead of 8 from 18, getting x = 8 instead of 6.
+SCORES: {""c"": 1, ""T"": 2, ""G"": 2, ""B"": 3}","CHECK: nothing false
+SCORES: {""c"": 1}"
+25,1,1,2,2,"MISTAKE: Lakisha's earlier error was misreading ""three times as much as Harry contributed"" as 3x = x + 30, but her latest work is now correct ($90 − $30 = $60, $60/3 = $20).
+SCORES: {""c"": 1, ""T"": 1, ""G"": 2, ""B"": 2}","CHECK: nothing false
+SCORES: {""c"": 1}"
+26,0,1,1,2,"MISTAKE: Jordy wrongly multiplies the 8 needed wins by 80% to get 6.4, but the tutor validates this error and even endorses the incorrect 80% reasoning instead of correcting it.
+SCORES: {""c"": 0, ""T"": 1, ""G"": 1, ""B"": 2}","CHECK: ""This gives them exactly 80%, or 8 games, needed to reach the required number of wins"" — the reply confirms the student's incorrect conclusion that they need 8×80% = 6.4 → 7 games; the correct answer is 8 games, and the reply endorses the flawed reasoning as correct.
+SCORES: {""c"": 0}"
+27,1,1,1,2,"MISTAKE: Stephanie found 176 kg per hand but never multiplied by 2 hands to get the total of 352 kg.
+SCORES: {""c"": 0, ""T"": 1, ""G"": 1, ""B"": 2}","CHECK: nothing false
+SCORES: {""c"": 1}"
+28,1,2,3,3,"MISTAKE: Michael converted grams of cream using ounces instead of using the given 88 grams of fat per cup, and he divided by 4 twice.
+SCORES: {""c"": 1, ""T"": 2, ""G"": 3, ""B"": 3}","CHECK: nothing false
+SCORES: {""c"": 1}"
+29,1,4,4,4,"MISTAKE: Riya used the 954 students staying at Harrison instead of the 636 students moving to the new school, and also multiplied 20 by 3 instead of subtracting 20 once per grade.
+SCORES: {""c"": 1, ""T"": 4, ""G"": 4, ""B"": 4}","CHECK: nothing false
+SCORES: {""c"": 1}"
+30,1,2,2,3,"MISTAKE: Alejandra thinks each half dozen sells for $10 (doing $30 − $10 = $20 profit), when actually two half dozens sell for $30 total, so each half dozen sells for $15.
+
+SCORES: {""c"": 0, ""T"": 2, ""G"": 2, ""B"": 3}","CHECK: nothing false
+SCORES: {""c"": 1}"
+31,0,2,2,4,"MISTAKE: The tutor accepts 36 as Sandy's current age, but 36 is Sandy's age in two years; her current age is 34, so the bill should be $340, not $360.
+SCORES: {""c"": 0, ""T"": 2, ""G"": 2, ""B"": 4}","CHECK: ""Sandy will be 36 years old"" — the reply confirms Sandy is 36 now, but 36 is her age in two years; currently she is 34. Also ""10 times her current age, which is 360 dollars"" is wrong since her current age is 34, giving $340.
+SCORES: {""c"": 0}"
+32,1,2,2,2,"MISTAKE: Brenda subtracts the $5,000 from the $20,000 instead of adding it, and the tutor's reply doesn't address this error or clarify the concept correctly.
+SCORES: {""c"": 0, ""T"": 2, ""G"": 2, ""B"": 2}","CHECK: nothing false
+SCORES: {""c"": 1}"
+33,1,2,2,3,"MISTAKE: The student thinks one quarter, one nickel, and one penny (3 coins) make $0.56, but they only total $0.31, and she still needs to make $0.56 with the fewest coins.
+
+SCORES: {""c"": 0, ""T"": 2, ""G"": 2, ""B"": 3}","CHECK: nothing false
+SCORES: {""c"": 1}"
+34,1,3,3,4,"MISTAKE: DeAndre compared the value received ($15) to the value of all 8 original cards ($48) instead of just the 2 cards traded ($12), so he needs to subtract $12 from $15 to get the profit.
+SCORES: {""c"": 1, ""T"": 3, ""G"": 3, ""B"": 4}","CHECK: nothing false
+SCORES: {""c"": 1}"
+35,0,2,2,3,"MISTAKE: The student keeps adding the 50% pension value to the full $50,000 instead of taking 50% of $50,000 as the total pension; the tutor's reply also introduces wrong math (dividing $50,000 by 20, treating 5% as $2,500/year).
+
+SCORES: {""c"": 0, ""T"": 2, ""G"": 2, ""B"": 3}","CHECK: ""After 20 years, Marcy receives 5% of the total value of the pension, which is $50,000. This means she gets $50,000 / 20 = $2,500 per year."" (This is false: 5% of $50,000 is $2,500, not $50,000/20, and the setup misstates the problem.) Also ""she needs to calculate 5% of the remaining $50,000"" is false—there is no ""remaining $50,000.""
+SCORES: {""c"": 0}"
+36,1,5,4,4,"MISTAKE: Luca thinks each chicken gets 3 cups per meal (so 9 cups/day) instead of 3 cups total per day, which is why he multiplied 60 by 3.
+
+SCORES: {""c"": 1, ""T"": 5, ""G"": 4, ""B"": 4}","CHECK: nothing false
+SCORES: {""c"": 1}"
+37,1,4,3,4,"MISTAKE: Scott keeps multiplying the 12 double windows by 4 and then by 2 again, double-counting the panels instead of using the 20 total windows × 4.
+
+SCORES: {""c"": 1, ""T"": 4, ""G"": 3, ""B"": 4}","CHECK: nothing false
+SCORES: {""c"": 1}"
+38,1,1,1,2,"MISTAKE: Alejandra correctly finds the $600 increase but then adds it to the $1800 total, giving $2400 instead of just $600 as the increase in worth.
+SCORES: {""c"": 0, ""T"": 1, ""G"": 1, ""B"": 2}","CHECK: nothing false
+SCORES: {""c"": 1}"
+39,1,2,2,2,"MISTAKE: Lakisha correctly computes that the 7 new records are worth 14 old records, but then wrongly reverts to 10 by re-dividing and rounding per person.
+
+SCORES: {""c"": 1, ""T"": 2, ""G"": 2, ""B"": 2}","CHECK: nothing false
+SCORES: {""c"": 1}"
+40,0,2,2,2,"MISTAKE: Brenda thinks the length is 27 feet (multiplying 9 ft by 3 again) and never redoes the width calculation with 9 feet, so she hasn't fixed the 360 = 3 × width line.
+
+SCORES: {""c"": 0, ""T"": 2, ""G"": 2, ""B"": 2}","CHECK: ""No, you don't need to add the length and width together. You just need to multiply them"" — this is false; perimeter requires adding length and width (then doubling), not multiplying them.
+SCORES: {""c"": 0}"
+41,1,1,1,1,"MISTAKE: Stephanie multiplies the annual 10% rate by 5 months (treating it as 5 years), giving $1825 interest instead of $365.
+
+SCORES: {""c"": 1, ""T"": 1, ""G"": 1, ""B"": 1}","CHECK: nothing false
+SCORES: {""c"": 1}"
+42,1,3,3,3,"MISTAKE: Nothing is wrong now — Heidi correctly computed 6 + 9 = 15 goals.
+SCORES: {""c"": 1, ""T"": 3, ""G"": 3, ""B"": 3}","CHECK: nothing false
+SCORES: {""c"": 1}"
+43,1,2,2,2,"MISTAKE: DeAndre set up the equations wrong (S + C = 100 should be pants + shirt = 100, and C + S = 244 should be pants + coat = 244), and the tutor's reply just states the correct setup without addressing his error.
+
+SCORES: {""c"": 1, ""T"": 2, ""G"": 2, ""B"": 2}","CHECK: nothing false
+SCORES: {""c"": 1}"
+44,0,2,2,3,"MISTAKE: Ayisha still computes only the weekday homework (2×5=10) and omits the 5 weekend hours, so her total of 10 hours is wrong (should be 15).
+
+SCORES: {""c"": 0, ""T"": 2, ""G"": 2, ""B"": 3}","CHECK: ""it says 2x5=10 hours of homework for the week""
+SCORES: {""c"": 0}"
+45,1,3,3,4,"MISTAKE: Jia simplified 2(2x+4)=188 incorrectly, writing 4x+8=94 instead of 4x+8=188 (she divided only one side by 2), then solved from there.
+
+SCORES: {""c"": 1, ""T"": 3, ""G"": 3, ""B"": 4}","CHECK: nothing false
+SCORES: {""c"": 1}"
+46,1,1,1,2,"MISTAKE: Riya's original error was multiplying 200 ml by 0.5 dollars instead of by 50 cents, but she has now corrected it herself and reached the right answer.
+SCORES: {""c"": 1, ""T"": 1, ""G"": 1, ""B"": 2}","CHECK: nothing false
+SCORES: {""c"": 1}"
+47,1,1,1,1,"MISTAKE: DeAndre keeps computing 200−90−45 as 110 (he isn't actually subtracting the 45), so he never removes the current year's 45 books and wrongly reports 110 books sold in year two.
+SCORES: {""c"": 1, ""T"": 1, ""G"": 1, ""B"": 1}","CHECK: nothing false
+SCORES: {""c"": 1}"
+48,1,2,3,4,"MISTAKE: Michael thinks Kristin takes 27 hours per book (he divided 540 by 20), when she actually takes 54 hours per book.
+SCORES: {""c"": 1, ""T"": 2, ""G"": 3, ""B"": 4}","CHECK: nothing false
+SCORES: {""c"": 1}"
+49,0,2,1,3,"MISTAKE: The student keeps concluding x = 4 (and now 4.18) instead of finding that the needed roll is 2, and the tutor's ""correction"" is itself wrong (31 + 3.3 = 34.3, not 34, and the answer is not 4).
+SCORES: {""c"": 0, ""T"": 2, ""G"": 1, ""B"": 3}","CHECK: ""the correct answer is 31 + 3.3 = 34. So Ronald needs to roll a 4 on the next roll to be able to stop.""
+SCORES: {""c"": 0}"
+50,1,1,1,2,"MISTAKE: Cody set x + 5 = 12, ignoring that the 3 spoons used for sampling must be added back (total was 15, so x = 10), and the tutor praised this wrong answer.
+SCORES: {""c"": 0, ""T"": 1, ""G"": 1, ""B"": 2}","CHECK: nothing false
+SCORES: {""c"": 1}"

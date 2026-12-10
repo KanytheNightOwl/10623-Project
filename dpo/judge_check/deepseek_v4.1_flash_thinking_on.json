@@ -1,0 +1,59 @@
+{
+  "judge_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "backend": "api",
+  "prompt_id": "70561ac3",
+  "api_extra_body": {
+    "chat_template_kwargs": {
+      "thinking": true
+    }
+  },
+  "method": "per-grader agreement averaged over graders (team agreement())",
+  "spearman_S": 0.8415098395264765,
+  "mean_kappa_TGB": 0.5742686602405467,
+  "c_pct_same": 94.66666666666667,
+  "n": 50,
+  "per_grader": [
+    {
+      "pair": "judge vs Maelle",
+      "items": 50,
+      "c: kappa": 0.9110320284697508,
+      "c: % same": 96.0,
+      "T: weighted kappa": 0.767879548306148,
+      "T: Spearman": 0.8267754380919765,
+      "G: weighted kappa": 0.8612297181895816,
+      "G: Spearman": 0.844813176471018,
+      "B: weighted kappa": 0.6906235126130413,
+      "B: Spearman": 0.710891351606566,
+      "mean kappa (T,G,B)": 0.7732442597029237,
+      "S: Spearman": 0.9200746808121193
+    },
+    {
+      "pair": "judge vs Opally",
+      "items": 50,
+      "c: kappa": 0.8305084745762712,
+      "c: % same": 92.0,
+      "T: weighted kappa": 0.6159754224270353,
+      "T: Spearman": 0.711718205835142,
+      "G: weighted kappa": 0.48765719608756397,
+      "G: Spearman": 0.6054946663682265,
+      "B: weighted kappa": 0.6548092674935643,
+      "B: Spearman": 0.6712511674876614,
+      "mean kappa (T,G,B)": 0.5861472953360546,
+      "S: Spearman": 0.8638942240183692
+    },
+    {
+      "pair": "judge vs Peilin",
+      "items": 50,
+      "c: kappa": 0.9110320284697508,
+      "c: % same": 96.0,
+      "T: weighted kappa": 0.3502304147465438,
+      "T: Spearman": 0.49222215758125465,
+      "G: weighted kappa": 0.27043544690603516,
+      "G: Spearman": 0.44168381801414996,
+      "B: weighted kappa": 0.469577415395406,
+      "B: Spearman": 0.48746867644269093,
+      "mean kappa (T,G,B)": 0.3634144256826617,
+      "S: Spearman": 0.7405606137489408
+    }
+  ]
+}
